@@ -1,0 +1,13 @@
+langchain
+langchain-community
+langchain-google-genai
+langchain-huggingface
+langchain-text-splitters
+pypdf
+faiss-cpu
+python-dotenv
+flask
+werkzeug
+docx2txt
+unstructured
+openpyxl

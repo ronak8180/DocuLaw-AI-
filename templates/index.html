@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="unified-dashboard">
+    <!-- Chat Section (Now Full Width) -->
+    <div class="chat-column full-width">
+        <div class="chat-container">
+            <div class="chat-history" id="chat-history">
+                <div class="message ai">
+                    <p>Hello! I am DocuLaw AI. How can I assist you with your legal queries today?</p>
+                </div>
+            </div>
+
+            <div class="input-area">
+                <div id="active-file-indicator" class="active-file-indicator" style="display: none;">
+                    <!-- Filename will be injected here -->
+                </div>
+                <div class="input-wrapper">
+                    <button class="attach-btn" id="attach-btn" title="Upload Document">
+                        <i class="fas fa-plus"></i>
+                    </button>
+                    <input type="file" id="file-input" accept=".pdf,.txt,.docx,.xlsx,.xls" style="display: none;">
+                    <textarea class="chat-input" id="chat-input" placeholder="Ask a legal question..."
+                        rows="1"></textarea>
+                    <button class="send-btn" id="send-btn">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

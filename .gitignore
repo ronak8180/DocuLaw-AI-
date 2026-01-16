@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Vector database
+faiss_index/
+
+# Uploaded documents
+uploads/
+
+# Documents
+*.pdf
+*.txt
+*.docx
+*.csv
+*.xlsx
+
+# OS files
+.DS_Store
+Thumbs.db

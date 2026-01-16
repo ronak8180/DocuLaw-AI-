@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DocuLaw AI - Intelligent Legal Assistant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <nav class="sidebar">
+            <div class="logo">
+                <i class="fas fa-scale-balanced"></i>
+                <span>DocuLaw AI</span>
+            </div>
+            <ul class="nav-links">
+                <li style="margin-bottom: 2rem;">
+                    <a href="#" id="new-chat-btn" class="new-chat-btn">
+                        <i class="fas fa-plus"></i>
+                        <span>New Chat</span>
+                    </a>
+                </li>
+                <li><a href="/" class="{{ 'active' if request.path == '/' else '' }}"><i class="fas fa-home"></i>
+                        Home</a></li>
+                <li><a href="/dashboard" class="{{ 'active' if request.path == '/dashboard' else '' }}"><i
+                            class="fas fa-columns"></i> Dashboard</a></li>
+            </ul>
+        </nav>
+
+        <main class="content-area">
+            {% block content %}{% endblock %}
+        </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+
+</html>

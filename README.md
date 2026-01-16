@@ -74,16 +74,8 @@ sequenceDiagram
 
 ---
 
-## 🎨 4. Frontend & User Experience
-The system is wrapped in a high-performance, **"Obsidian" Deep-Dark Theme**.
 
-- **Unified Dashboard**: 2-column layout (left for files, right for chat).
-- **Real-Time Indicators**: Dynamic file badges show which document is currently "Live."
-- **Citations**: The UI recognizes the XML-style tags from the AI and renders them as clickable or highlighted references.
-
----
-
-## 🛠️ 5. Key Technical Terms
+## 🛠️ 4. Key Technical Terms
 - **RAG**: Retrieval-Augmented Generation (The system's "reading" ability).
 - **Embeddings**: Turning words into numbers to calculate "meaning."
 - **Semantic Search**: Searching for *concept* rather than just *keywords*.
